@@ -96,8 +96,8 @@ AWS SageMaker/ECR/App Runner
 ## 📫 Get In Touch
 
 <p align="center">
-  <a href="mailto:emilhed1993@gmail.com">
-    <img src="https://img.shields.io/badge/email-emilhed1993%40gmail.com-blue.svg?style=for-the-badge&logo=gmail&logoColor=white" height="24">
+  <a href="mailto:emil@emilhed.com">
+    <img src="https://img.shields.io/badge/email-emil%40emilhed.com-blue.svg?style=for-the-badge&logo=gmail&logoColor=white" height="24">
   </a>
   <a href="https://www.linkedin.com/in/emil-hed">
     <img src="https://img.shields.io/badge/LinkedIn-emil--hed-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="24">
