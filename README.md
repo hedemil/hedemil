@@ -1,7 +1,8 @@
 <!-- Hero / Intro -->
 <h1 align="center">👋 Emil Hed</h1>
 <p align="center">
-    <i>Systems, Control & Robotics M.Sc.</i> @ KTH Royal Institute of Technology<br>
+    <b>Founding Robotics Engineer @ <a href="https://cotarobotics.com">Cota Robotics</a></b><br>
+    <i>M.Sc. Systems, Control & Robotics</i> @ KTH Royal Institute of Technology<br>
     Embodied AI • ML • Perception • Control • Deployed Systems
 </p>
 
@@ -21,11 +22,11 @@
 
 ---
 
-## Currently Building
+## Currently
 
-**Master's Thesis** — Low-latency Vision-Language-Action models  
-Replacing DiT + rectified flow action heads with **one-step generative flows** to cut inference time while maintaining robotic task success rates.  
-*Target: Real-time deployment-ready policies for vision-language robotic control.*
+**[Cota Robotics](https://cotarobotics.com)** — Founding Robotics Engineer *(since June 2026)*  
+Building retail robots that receive deliveries, move goods to the right aisle and stock shelves in grocery stores.  
+*Physical AI, delivered as a turnkey service to Nordic retailers.*
 
 **Swirl** (co-founder) — Multimodal wine label recognition  
 Built **98% accuracy** visual search with **≤400ms** end-to-end latency  
@@ -33,7 +34,27 @@ Built **98% accuracy** visual search with **≤400ms** end-to-end latency
 
 ---
 
+## 🎓 Master's Thesis
+
+**[MeanFlow Action Heads for VLA: One-Step Generative Policies for Latency-Efficient Robot Control](https://github.com/hedemil/flower_vla_pret)**  
+*KTH, 2026 · In collaboration with Modulai*
+
+The multi-step Rectified Flow action head in **FLOWER**, a compact VLA, replaced by a **single-step Improved MeanFlow (iMF)** head. Both variants pretrained from scratch on the same data, then fine-tuned and evaluated in closed-loop simulation on **LIBERO** and **CALVIN**.
+
+- **One step, same performance:** iMF@1 matches the multi-step RF baseline on LIBERO and CALVIN
+- **~2× faster inference:** 67 ms → 33 ms per action chunk (RTX 4090)
+- **Holds up on long tasks:** compared with one-step RF, the advantage grows with chain length (+7.8 pp at 5 chained tasks on CALVIN-D)
+- **Reacts faster in real time:** when latency shows up as stale observations, the faster head recovers +0.42 mean chain length over 4-step RF
+
+Code: [pretraining](https://github.com/hedemil/flower_vla_pret) · [fine-tuning & eval](https://github.com/hedemil/flower_vla_calvin)
+
+---
+
 ## Technical Focus
+
+**Embodied AI**  
+Vision-Language-Action models • Flow matching / MeanFlow • Imitation learning  
+LIBERO • CALVIN • Large-scale robot-data pretraining  
 
 **Perception & Robotics**  
 Graph-SLAM with GTSAM + custom DBSCAN landmark detection (Victoria Park dataset)  
@@ -63,19 +84,20 @@ AWS SageMaker/ECR/App Runner
 | Project | What I Built | Tech | Impact |
 |---------|--------------|------|--------|
 | **[GraphSLAM](https://github.com/hedemil/GraphSLAM)** | Full pipeline + natural landmark detection | GTSAM • DBSCAN • Python | Robust loop closure on Victoria Park |
-| **[MEANFLOWER VLA](https://github.com/hedemil/flower_vla_calvin)** | 1-step flow action heads for FLOWER VLA | PyTorch • Generative flows | Latency reduction for robotic policies |
+| **[MeanFlow VLA](https://github.com/hedemil/flower_vla_pret)** | 1-step MeanFlow action heads for FLOWER VLA (M.Sc. thesis) | PyTorch • Flow matching • LIBERO/CALVIN | ~2× lower latency, same task success |
 | **[World3-DQN](https://github.com/hedemil/World3-DQN)** | Double DQN for sustainability policies | PyTorch • RL | Long-horizon control in nonlinear dynamics |
 | **[Swirl](https://www.swirlyourwines.com/)** | Real-time label → embedding → info pipeline | YOLOv8 CLIP AWS | 98% acc, 400ms latency |
 
-**Bachelor Thesis:** [Double Deep Q-Learning on World3](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-357839)
+**Master's Thesis:** [MeanFlow Action Heads for VLA](https://github.com/hedemil/flower_vla_pret)  
+**Bachelor's Thesis:** [Double Deep Q-Learning on World3](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-357839)
 
 ---
 
 ## 📫 Get In Touch
 
 <p align="center">
-  <a href="mailto:emhed@kth.se">
-    <img src="https://img.shields.io/badge/email-emhed%40kth.se-blue.svg?style=for-the-badge&logo=gmail&logoColor=white" height="24">
+  <a href="mailto:emilhed1993@gmail.com">
+    <img src="https://img.shields.io/badge/email-emilhed1993%40gmail.com-blue.svg?style=for-the-badge&logo=gmail&logoColor=white" height="24">
   </a>
   <a href="https://www.linkedin.com/in/emil-hed">
     <img src="https://img.shields.io/badge/LinkedIn-emil--hed-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="24">
